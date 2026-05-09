@@ -69,7 +69,7 @@ Keep skill bodies concise and operational. Put detailed supporting material in `
 Run the skill validator when PyYAML is available:
 
 ```powershell
-python C:/Users/holan/.codex/skills/.system/skill-creator/scripts/quick_validate.py .agents/skills/<skill-name>
+python C:/Users/<username>/.codex/skills/.system/skill-creator/scripts/quick_validate.py .agents/skills/<skill-name>
 ```
 
 Run a whitespace check before committing:
