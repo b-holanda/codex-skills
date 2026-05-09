@@ -1,9 +1,9 @@
 ---
-name: make-web-service
-description: A skill that generates web service code using a Model-View-Controller (MVC) architecture based on user requirements. It can create models, views, controllers, services, repositories, configuration, and tests in various programming languages and frameworks, helping developers quickly set up web service projects.
+name: make-mvc-web-service
+description: Generate or modify MVC web services and server-rendered web applications. Use when Codex needs to scaffold or extend Model-View-Controller projects with models, views, controllers, services, repositories, validation, database access, configuration, security, Docker support, documentation, and tests across common web frameworks. Prefer this skill when the user explicitly asks for MVC, controllers with views/templates, route-based server-rendered screens, or a web service organized around model/view/controller responsibilities; avoid using it for API-only work unless the user requests MVC structure.
 ---
 
-# About MVC
+# Make MVC Web Service
 
 MVC is a software architecture pattern that separates an application into three primary responsibilities: Model, View, and Controller. This separation improves maintainability, testability, and clarity when the application grows beyond a single script or page.
 
@@ -26,7 +26,7 @@ MVC is a software architecture pattern that separates an application into three 
 11. **Externalize Configuration**: Store environment-specific settings and secrets outside the codebase.
 12. **Document the Shape**: Document routes, models, services, repositories, environment variables, and deployment assumptions when scaffolding a project.
 
-## When to Use MVC
+## MVC Fit Criteria
 
 - **Web Applications**: MVC is a natural fit for applications that receive requests, load or change data, and render responses.
 - **Small to Medium Applications**: MVC gives enough structure to prevent tangled code without requiring a heavy distributed architecture.
