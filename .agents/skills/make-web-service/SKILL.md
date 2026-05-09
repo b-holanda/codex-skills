@@ -1,9 +1,9 @@
 ---
-name: mvc-builder
-description: A skill that generates code for a Model-View-Controller (MVC) architecture based on user requirements. It can create models, views, and controllers in various programming languages and frameworks, helping developers quickly set up their projects.
+name: make-web-service
+description: A skill that generates web service code using a Model-View-Controller (MVC) architecture based on user requirements. It can create models, views, controllers, services, repositories, configuration, and tests in various programming languages and frameworks, helping developers quickly set up web service projects.
 ---
 
-# MVC Builder
+# About MVC
 
 MVC is a software architecture pattern that separates an application into three primary responsibilities: Model, View, and Controller. This separation improves maintainability, testability, and clarity when the application grows beyond a single script or page.
 
